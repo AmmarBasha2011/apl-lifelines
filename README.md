@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة lifelines للغة APL
 
 تحليل البقاء. كلمات عربية للغة APL تلف حزمة Python الحقيقية `lifelines`.
